@@ -13,5 +13,5 @@
 - ✅ [Chương II: Vectơ & Hệ trục tọa độ trong không gian](chuong-2-vecto-khong-gian.md)
 - ✅ [Chương III: Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm](chuong-3-thong-ke-ghep-nhom.md)
 - ✅ [Chương IV: Nguyên hàm và tích phân](chuong-4-nguyen-ham-tich-phan.md)
-- ⏳ Chương V: Phương pháp tọa độ trong không gian $Oxyz$ *(Đang cập nhật)*
+- ✅ [Chương V: Phương pháp tọa độ trong không gian $Oxyz$](chuong-5-phuong-phap-toa-do-oxyz.md)
 - ⏳ Chương VI: Xác suất có điều kiện *(Đang cập nhật)*
