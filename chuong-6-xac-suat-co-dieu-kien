@@ -1,0 +1,136 @@
+# 📘 Chương VI: Xác suất có điều kiện (Toán 12)
+
+> **Cách tự ôn:** Phân biệt thật kỹ **biến cố đã xảy ra** (đứng sau dấu gạch đứng `$|$`) với **biến cố cần tính xác suất** (đứng trước dấu gạch đứng), vẽ nhanh sơ đồ hình cây cho các bài toán nhiều giai đoạn, và luôn kiểm tra tổng xác suất của các nhánh xuất phát từ cùng một nút phải bằng **$1$**. Tự nháp trước khi bấm mở **Gợi ý & Đáp số**.
+
+---
+
+## 🔹 Kỹ năng 01: Xác suất có điều kiện & Công thức nhân xác suất (Bài 18)
+
+### 1. Quy trình & Công thức cốt lõi
+- **Định nghĩa xác suất có điều kiện:** Cho hai biến cố $A$ và $B$ bất kì với $P(B) > 0$. Xác suất của biến cố $A$ với điều kiện biến cố $B$ đã xảy ra được kí hiệu là $P(A|B)$ và tính bởi:
+  $$P(A|B) = \frac{P(AB)}{P(B)}$$
+  *(Trong không gian mẫu hữu hạn các kết quả đồng khả năng: $P(A|B) = \frac{n(AB)}{n(B)}$).*
+- **Công thức nhân xác suất:** Với hai biến cố $A, B$ bất kì:
+  $$P(AB) = P(B) \cdot P(A|B) = P(A) \cdot P(B|A)$$
+- **Trường hợp hai biến cố độc lập:** Nếu $A$ và $B$ độc lập thì việc biến cố này xảy ra không ảnh hưởng đến biến cố kia:
+  $$P(A|B) = P(A) \quad \text{và} \quad P(AB) = P(A) \cdot P(B)$$
+
+### 2. Ba "cái bẫy" hay mất điểm
+1. **Đảo ngược thứ tự $P(A|B)$ và $P(B|A)$:** Đọc đề không kỹ dẫn đến nhầm mẫu số. Hãy nhớ: *"Biết $B$ đã xảy ra"* $\Rightarrow$ $B$ là **điều kiện** (nằm ở **mẫu số** và đứng **sau** dấu gạch $|$).
+2. **Áp dụng nhầm công thức độc lập $P(AB) = P(A) \cdot P(B)$ cho bài toán rút không hoàn lại:** Khi lấy lần lượt các phần tử mà **không trả lại**, xác suất ở lần thứ hai đã thay đổi nên hai biến cố **không độc lập**, bắt buộc phải dùng $P(AB) = P(A) \cdot P(B|A)$.
+3. **Nhầm lẫn giữa $P(A|B)$ (xác suất có điều kiện) và $P(AB)$ (xác suất của biến cố giao):**
+   - $P(AB)$: Cả $A$ và $B$ cùng xảy ra trên toàn bộ không gian mẫu $\Omega$.
+   - $P(A|B)$: Thu hẹp không gian mẫu chỉ còn lại trong biến cố $B$.
+
+### 3. Bài tập tự luyện (Kỹ năng 01)
+**Bài 1.1 (Tính xác suất có điều kiện từ bảng/số liệu):** Một hộp có $12$ viên bi, trong đó có $7$ viên bi đỏ (gồm $4$ bi đỏ đánh số chẵn, $3$ bi đỏ đánh số lẻ) và $5$ viên bi xanh (gồm $2$ bi xanh đánh số chẵn, $3$ bi xanh đánh số lẻ). Lấy ngẫu nhiên một viên bi từ hộp. Biết rằng viên bi lấy ra mang số chẵn, tính xác suất để viên bi đó có màu đỏ *(làm tròn kết quả đến hàng phần trăm)*.
+
+<details>
+<summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.1</summary>
+
+- Gọi $A$ là biến cố *"Viên bi lấy ra có màu đỏ"*, $B$ là biến cố *"Viên bi lấy ra mang số chẵn"*.
+- Ta cần tính $P(A|B)$.
+- Số viên bi mang số chẵn là: $n(B) = 4 + 2 = 6$.
+- Số viên bi vừa màu đỏ vừa mang số chẵn là: $n(AB) = 4$.
+- Áp dụng công thức xác suất có điều kiện:
+  $$P(A|B) = \frac{n(AB)}{n(B)} = \frac{4}{6} = \frac{2}{3} \approx 0,67$$
+- **Đáp số:** `0,67` *(Bẫy: nếu tính nhầm $P(B|A)$ sẽ lấy $\frac{4}{7} \approx 0,57$ là sai).*
+
+</details>
+
+**Bài 1.2 (Công thức nhân xác suất – rút không hoàn lại):** Một lô hàng có $10$ sản phẩm, trong đó có $3$ phế phẩm. Lấy ngẫu nhiên lần lượt từng sản phẩm để kiểm tra theo phương thức **không hoàn lại** cho đến khi lấy được $2$ sản phẩm thì dừng lại. Tính xác suất để cả $2$ sản phẩm lấy ra đều là chính phẩm.
+
+<details>
+<summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.2</summary>
+
+- Lô hàng có $10 - 3 = 7$ chính phẩm và $3$ phế phẩm.
+- Gọi $A_1$ là biến cố *"Lần 1 lấy được chính phẩm"*, $A_2$ là biến cố *"Lần 2 lấy được chính phẩm"*.
+- Ở lần 1: $P(A_1) = \frac{7}{10}$.
+- Khi $A_1$ đã xảy ra, trong lô còn $9$ sản phẩm với $6$ chính phẩm nên $P(A_2|A_1) = \frac{6}{9} = \frac{2}{3}$.
+- Áp dụng công thức nhân xác suất:
+  $$P(A_1A_2) = P(A_1) \cdot P(A_2|A_1) = \frac{7}{10} \cdot \frac{6}{9} = \frac{7}{15}$$
+- **Đáp số:** `7/15` *(hoặc làm tròn `0,47`)* *(Bẫy: nếu nhầm là có hoàn lại và tính $\frac{7}{10} \cdot \frac{7}{10} = \frac{49}{100}$ sẽ ra sai).*
+
+</details>
+
+---
+
+## 🔹 Kỹ năng 02: Sơ đồ hình cây & Công thức xác suất toàn phần (Bài 19)
+
+### 1. Quy trình & Công thức cốt lõi
+- **Hệ đầy đủ hai biến cố:** Hai biến cố $A$ và $\overline{A}$ tạo thành một phân hoạch không gian mẫu, với $P(A) + P(\overline{A}) = 1$.
+- **Công thức xác suất toàn phần:** Với mọi biến cố $B$ và biến cố $A$ thỏa mãn $0 < P(A) < 1$:
+  $$P(B) = P(A) \cdot P(B|A) + P(\overline{A}) \cdot P(B|\overline{A})$$
+- **Kỹ thuật Sơ đồ hình cây (Tree Diagram):**
+  + **Bước 1 (Tầng 1):** Chia các nhánh theo nguyên nhân/giai đoạn 1 ($A$ và $\overline{A}$).
+  + **Bước 2 (Tầng 2):** Từ mỗi nhánh tầng 1, rẽ tiếp các nhánh kết quả ($B$ và $\overline{B}$) kèm xác suất có điều kiện tương ứng.
+  + **Bước 3 (Tính tổng):** Nhân xác suất dọc theo từng đường đi dẫn tới biến cố $B$, sau đó **cộng** các tích đó lại.
+
+*Mẹo nhớ vĩnh viễn:* **"Đi dọc thì NHÂN, gom nhánh thì CỘNG"** — và tổng xác suất tại mỗi ngã ba rẽ nhánh luôn bằng **$1$**.
+
+### 2. Ba "cái bẫy" hay mất điểm
+1. **Quên tính nhánh biến cố đối $\overline{A}$:** Khi đề chỉ cho $P(A) = 0,6$, học sinh hay quên tự suy ra $P(\overline{A}) = 1 - 0,6 = 0,4$ dẫn đến thiếu một số hạng trong công thức toàn phần.
+2. **Đọc sai ý nghĩa xác suất có điều kiện ở tầng 2:** Đề cho *"Tỉ lệ phế phẩm của máy I là $2\%$"* nghĩa là $P(B|A) = 0,02$ (đã biết do máy I sản xuất), **không** phải $P(AB) = 0,02$.
+3. **Bỏ sót trường hợp khi chuyển vật từ hộp này sang hộp kia:** Khi lấy ngẫu nhiên $1$ viên bi từ hộp I bỏ sang hộp II rồi mới rút từ hộp II, trạng thái hộp II thay đổi phụ thuộc vào màu viên bi được chuyển sang — bắt buộc phải chia đủ $2$ trường hợp chuyển.
+
+### 3. Bài tập tự luyện (Kỹ năng 02)
+**Bài 2.1 (Bài toán sản xuất – phân xưởng):** Một nhà máy có hai phân xưởng I và II cùng sản xuất một loại linh kiện. Phân xưởng I sản xuất $60\%$ tổng sản lượng, phân xưởng II sản xuất $40\%$ tổng sản lượng. Tỉ lệ linh kiện đạt chuẩn của phân xưởng I là $95\%$ và của phân xưởng II là $90\%$. Chọn ngẫu nhiên một linh kiện của nhà máy, tính xác suất để linh kiện đó đạt chuẩn.
+
+<details>
+<summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.1</summary>
+
+- Gọi $A$ là biến cố *"Linh kiện do phân xưởng I sản xuất"* $\Rightarrow \overline{A}$ là biến cố *"Linh kiện do phân xưởng II sản xuất"*.
+- Ta có: $P(A) = 0,6$; $P(\overline{A}) = 0,4$.
+- Gọi $B$ là biến cố *"Linh kiện đạt chuẩn"*. Theo đề bài:
+  $$P(B|A) = 0,95 \quad \text{và} \quad P(B|\overline{A}) = 0,90$$
+- Áp dụng công thức xác suất toàn phần:
+  $$P(B) = P(A) \cdot P(B|A) + P(\overline{A}) \cdot P(B|\overline{A}) = 0,6 \cdot 0,95 + 0,4 \cdot 0,90 = 0,57 + 0,36 = 0,93$$
+- **Đáp số:** `0,93`
+
+</details>
+
+**Bài 2.2 (Chuyển bi giữa hai hộp):** Hộp thứ nhất có $4$ bi trắng và $6$ bi đen. Hộp thứ hai có $5$ bi trắng và $3$ bi đen. Lấy ngẫu nhiên $1$ viên bi từ hộp thứ nhất bỏ sang hộp thứ hai, sau đó lấy ngẫu nhiên $1$ viên bi từ hộp thứ hai. Tính xác suất để viên bi lấy ra từ hộp thứ hai là bi trắng *(làm tròn kết quả đến hàng phần trăm)*.
+
+<details>
+<summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.2</summary>
+
+- Gọi $A$ là biến cố *"Viên bi chuyển từ hộp 1 sang hộp 2 là bi trắng"* $\Rightarrow P(A) = \frac{4}{10} = 0,4$.
+- Suy ra $\overline{A}$ là biến cố *"Viên bi chuyển sang là bi đen"* $\Rightarrow P(\overline{A}) = \frac{6}{10} = 0,6$.
+- Gọi $B$ là biến cố *"Viên bi lấy ra từ hộp 2 là bi trắng"*. Sau khi nhận thêm $1$ bi, hộp 2 có tổng cộng $9$ viên bi:
+  + Nếu $A$ xảy ra: hộp 2 có $6$ trắng, $3$ đen $\Rightarrow P(B|A) = \frac{6}{9} = \frac{2}{3}$.
+  + Nếu $\overline{A}$ xảy ra: hộp 2 có $5$ trắng, $4$ đen $\Rightarrow P(B|\overline{A}) = \frac{5}{9}$.
+- Áp dụng công thức xác suất toàn phần:
+  $$P(B) = 0,4 \cdot \frac{6}{9} + 0,6 \cdot \frac{5}{9} = \frac{2,4 + 3}{9} = \frac{5,4}{9} = 0,6$$
+- **Đáp số:** `0,6` *(hoặc `0,60`)*
+
+</details>
+
+---
+
+## 🔹 Kỹ năng 03: Công thức Bayes – Tìm xác suất nguyên nhân (Bài 19)
+
+### 1. Quy trình & Công thức cốt lõi
+- **Ý nghĩa thực tế:** Nếu công thức xác suất toàn phần đi từ **Nguyên nhân $\rightarrow$ Kết quả** $P(B)$, thì công thức Bayes đi ngược từ **Kết quả đã biết $\rightarrow$ Nguyên nhân** $P(A|B)$.
+- **Công thức Bayes:** Cho hai biến cố $A$ và $B$ với $P(A) > 0$, $P(B) > 0$:
+  $$P(A|B) = \frac{P(A) \cdot P(B|A)}{P(B)} = \frac{P(A) \cdot P(B|A)}{P(A) \cdot P(B|A) + P(\overline{A}) \cdot P(B|\overline{A})}$$
+- **Mẹo tính nhanh theo Sơ đồ hình cây:**
+  $$P(\text{Nhánh } A \mid \text{Kết quả } B) = \frac{\text{Tích xác suất của nhánh dẫn tới } A \text{ và } B}{\text{Tổng xác suất của tất cả các nhánh dẫn tới } B}$$
+
+### 2. Ba "cái bẫy" hay mất điểm
+1. **Nhầm lẫn "độ nhạy" và "dương tính giả" trong bài toán xét nghiệm y khoa:**
+   - Người **mắc bệnh ($A$)** có kết quả **dương tính ($B$)**: $P(B|A)$ *(tỉ lệ phát hiện đúng)*.
+   - Người **không mắc bệnh ($\overline{A}$)** vẫn cho kết quả **dương tính ($B$)**: $P(B|\overline{A})$ *(tỉ lệ dương tính giả)*. Nhiều học sinh lấy nhầm $1 - P(B|A)$ thay cho $P(B|\overline{A})$ là **SAI** vì hai xác suất này nằm trên hai nhánh khác nhau!
+2. **Quên đổi đơn vị phần trăm sang số thập phân:** Ví dụ $0,5\% = 0,005$ nhưng học sinh bấm nhầm thành $0,05$ ($5\%$) làm sai lệch hoàn toàn kết quả cuối.
+3. **Tính đúng tử số và mẫu số nhưng chia ngược phân số:** Dẫn đến kết quả lớn hơn $1$ (xác suất không bao giờ vượt quá $1$).
+
+### 3. Bài tập tự luyện (Kỹ năng 03)
+**Bài 3.1 (Bài toán xét nghiệm y khoa kinh điển):** Một loại xét nghiệm nhanh một căn bệnh có độ chính xác như sau: nếu một người mắc bệnh thì xác suất cho kết quả dương tính là $98\%$; nếu một người không mắc bệnh thì xác suất cho kết quả dương tính (dương tính giả) là $5\%$. Biết tỉ lệ người mắc căn bệnh này trong cộng đồng là $2\%$. Chọn ngẫu nhiên một người đi xét nghiệm và thấy kết quả là **dương tính**. Tính xác suất để người đó thực sự **mắc bệnh** *(làm tròn kết quả đến hàng phần trăm)*.
+
+<details>
+<summary>👉 Bấm xem Gợi ý & Đáp số Bài 3.1</summary>
+
+- Gọi $A$ là biến cố *"Người được chọn mắc bệnh"* $\Rightarrow P(A) = 0,02$ và $P(\overline{A}) = 0,98$.
+- Gọi $B$ là biến cố *"Kết quả xét nghiệm dương tính"*. Theo giả thiết:
+  + $P(B|A) = 0,98$ (mắc bệnh và dương tính).
+  + $P(B|\overline{A}) = 0,05$ (không mắc bệnh nhưng dương tính giả).
+- Xác suất toàn phần của kết quả dương tính $P(B)$:
