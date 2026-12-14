@@ -10,7 +10,7 @@
 ## 📑 Mục lục 6 Chương (Toán 12 – Kết nối tri thức)
 
 - ✅ [Chương I: Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số](chuong-1-ung-dung-dao-ham.md)
-- ⏳ Chương II: Vectơ & Hệ trục tọa độ trong không gian *(Đang cập nhật)*
+- ✅ [Chương II: Vectơ & Hệ trục tọa độ trong không gian](chuong-2-vecto-khong-gian.md)
 - ⏳ Chương III: Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm *(Đang cập nhật)*
 - ⏳ Chương IV: Nguyên hàm và tích phân *(Đang cập nhật)*
 - ⏳ Chương V: Phương pháp tọa độ trong không gian $Oxyz$ *(Đang cập nhật)*
