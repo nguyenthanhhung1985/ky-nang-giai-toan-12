@@ -11,15 +11,15 @@
 - **Bước 2 (Đạo hàm & Điểm tới hạn):** Tính $y'$, giải $y' = 0$ và tìm các điểm làm $y'$ không xác định thuộc $D$.
 - **Bước 3 (Bảng biến thiên & Kết luận):** Kẻ 2 sọc `||` tại điểm gián đoạn và kết luận **từng khoảng rời nhau**.
 
-*Ví dụ nhanh:* Với $y = \frac{x^2 + 3}{x + 1}$ có $D = \mathbb{R}\setminus\{-1\}$, $y' = \frac{x^2 + 2x - 3}{(x+1)^2} = 0 \Leftrightarrow x = -3$ hoặc $x = 1$. Hàm số nghịch biến trên từng khoảng $(-3; -1)$ và $(-1; 1)$.
+*Ví dụ nhanh:* Với $y = \dfrac{x^2 + 3}{x + 1}$ có $D = \mathbb{R}\setminus\{-1\}$, $y' = \dfrac{x^2 + 2x - 3}{(x+1)^2} = 0 \Leftrightarrow x = -3$ hoặc $x = 1$. Hàm số nghịch biến trên từng khoảng $(-3; -1)$ và $(-1; 1)$.
 
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Gộp khoảng qua điểm gián đoạn:** Kết luận $(-3; 1)$ hoặc $(-3; -1) \cup (-1; 1)$ là **SAI** $\rightarrow$ Phải tách bằng chữ **"và"**.
-2. **Quên điều kiện điểm gián đoạn ngoài khoảng $K$:** Với $y = \frac{ax+b}{cx+d}$ đơn điệu trên $K$, ngoài $ad - bc > 0$ (hoặc $< 0$), phải có $-\frac{d}{c} \notin K$.
+2. **Quên điều kiện điểm gián đoạn ngoài khoảng $K$:** Với $y = \dfrac{ax+b}{cx+d}$ đơn điệu trên $K$, ngoài $ad - bc > 0$ (hoặc $< 0$), phải có $-\dfrac{d}{c} \notin K$.
 3. **Nhầm cực trị hàm số với đồ thị:** Cực trị *hàm số* là $x_0$; cực trị *đồ thị* là điểm $M(x_0; y_0)$.
 
 ### 3. Bài tập tự luyện (Kỹ năng 01)
-**Bài 1.1:** Có bao nhiêu giá trị nguyên của tham số $m$ để hàm số $y = \frac{mx + 9}{x + m}$ nghịch biến trên khoảng $(-1; +\infty)$?
+**Bài 1.1:** Có bao nhiêu giá trị nguyên của tham số $m$ để hàm số $y = \dfrac{mx + 9}{x + m}$ nghịch biến trên khoảng $(-1; +\infty)$?
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.1</summary>
@@ -52,7 +52,7 @@
   + **Tiệm cận đứng:** Nghiệm mẫu số $x_0$ khiến giới hạn phải hoặc trái tiến ra $\pm\infty$.
   + **Tiệm cận xiên:** $y = ax + b$ ($a \ne 0$) thỏa $\lim_{x \to \pm\infty}[f(x) - (ax+b)] = 0$.
 
-*Ví dụ nhanh:* Trên $[1; 4]$, hàm $y = x + \frac{4}{x}$ có $y' = 1 - \frac{4}{x^2} = 0 \Leftrightarrow x = 2 \in [1; 4]$. Có $y(1)=5, y(2)=4, y(4)=5 \Rightarrow \max = 5, \min = 4$. TCĐ: $x = 0$; TCX: $y = x$.
+*Ví dụ nhanh:* Trên $[1; 4]$, hàm $y = x + \dfrac{4}{x}$ có $y' = 1 - \dfrac{4}{x^2} = 0 \Leftrightarrow x = 2 \in [1; 4]$. Có $y(1)=5, y(2)=4, y(4)=5 \Rightarrow \max = 5, \min = 4$. TCĐ: $x = 0$; TCX: $y = x$.
 
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Nghiệm mẫu trùng nghiệm tử:** Nếu thay $x_0$ vào tử cũng bằng $0$ và rút gọn hết làm giới hạn hữu hạn thì $x = x_0$ **không** phải TCĐ.
@@ -60,25 +60,25 @@
 3. **Bẫy chiều biến thiên khi tìm $m$:** Tìm được $m$ từ $\max/\min$ trên $[u; v]$ phải thử lại xem có khớp dấu $y'$ đang giả sử không.
 
 ### 3. Bài tập tự luyện (Kỹ năng 02)
-**Bài 2.1:** Tìm tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \frac{\sqrt{x^2 + 3} - 2}{x - 1}$.
+**Bài 2.1:** Tìm tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \dfrac{\sqrt{x^2 + 3} - 2}{x - 1}$.
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.1</summary>
 
-- Tại $x = 1$: $\lim_{x \to 1} \frac{\sqrt{x^2+3}-2}{x-1} = \lim_{x \to 1} \frac{x+1}{\sqrt{x^2+3}+2} = \frac{1}{2}$ (hữu hạn $\Rightarrow$ 0 TCĐ).
+- Tại $x = 1$: $\lim_{x \to 1} \dfrac{\sqrt{x^2+3}-2}{x-1} = \lim_{x \to 1} \dfrac{x+1}{\sqrt{x^2+3}+2} = \dfrac{1}{2}$ (hữu hạn $\Rightarrow$ 0 TCĐ).
 - Khi $x \to +\infty$: $\lim y = 1$ (TCN $y = 1$). Khi $x \to -\infty$: $\lim y = -1$ (TCN $y = -1$).
 - **Đáp số:** `2`
 
 </details>
 
-**Bài 2.2:** Tìm giá trị của tham số thực $m$ để hàm số $y = \frac{x + m}{x + 1}$ có giá trị lớn nhất trên đoạn $[1; 2]$ bằng $4$.
+**Bài 2.2:** Tìm giá trị của tham số thực $m$ để hàm số $y = \dfrac{x + m}{x + 1}$ có giá trị lớn nhất trên đoạn $[1; 2]$ bằng $4$.
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.2</summary>
 
-- $y' = \frac{1 - m}{(x+1)^2}$.
+- $y' = \dfrac{1 - m}{(x+1)^2}$.
 - Nếu $m < 1$: $\max_{[1;2]} y = y(2) = \frac{2+m}{3} = 4 \Leftrightarrow m = 10$ (**Loại** vì không thỏa $m < 1$).
-- Nếu $m > 1$: $\max_{[1;2]} y = y(1) = \frac{1+m}{2} = 4 \Leftrightarrow m = 7$ (**Nhận**).
+- Nếu $m > 1$: $\max_{[1;2]} y = y(1) = \dfrac{1+m}{2} = 4 \Leftrightarrow m = 7$ (**Nhận**).
 - **Đáp số:** `7`
 
 </details>
