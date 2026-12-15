@@ -1,6 +1,6 @@
 # 📘 Chương IV: Nguyên hàm và Tích phân (Toán 12)
 
-> **Cách tự ôn:** Cẩn thận hệ số $\frac{1}{a}$, dấu trị tuyệt đối trong $\ln|...|$ và phân biệt rõ khi nào **có $\pi$** hay **không có $\pi$** ở bài thể tích. Tự nháp trước khi bấm mở **Gợi ý & Đáp số**.
+> **Cách tự ôn:** Cẩn thận hệ số $\dfrac{1}{a}$, dấu trị tuyệt đối trong $\ln|...|$ và phân biệt rõ khi nào **có $\pi$** hay **không có $\pi$** ở bài thể tích. Tự nháp trước khi bấm mở **Gợi ý & Đáp số**.
 
 ---
 
@@ -9,25 +9,25 @@
 ### 1. Quy trình giải chuẩn 3 bước
 - **Bước 1 (Biến đổi về tổng/hiệu cơ bản):** Không có công thức nguyên hàm cho tích hay thương tổng quát $\rightarrow$ phải **khai triển tích**, **tách phân thức** hoặc **hạ bậc lượng giác** trước.
 - **Bước 2 (Áp dụng bảng nguyên hàm & hệ số mở rộng):**
-  + $\int \frac{1}{x}\,dx = \ln|x| + C$, $\quad\int a^x\,dx = \frac{a^x}{\ln a} + C$ ($0 < a \ne 1$).
-  + Công thức mở rộng bậc nhất: Nếu $\int f(x)\,dx = F(x) + C$ thì $\int f(ax+b)\,dx = \frac{1}{a}F(ax+b) + C$ ($a \ne 0$).
+  + $\int \dfrac{1}{x}\,dx = \ln|x| + C$, $\quad\int a^x\,dx = \dfrac{a^x}{\ln a} + C$ ($0 < a \ne 1$).
+  + Công thức mở rộng bậc nhất: Nếu $\int f(x)\,dx = F(x) + C$ thì $\int f(ax+b)\,dx = \dfrac{1}{a}F(ax+b) + C$ ($a \ne 0$).
 - **Bước 3 (Tìm $C$ theo giả thiết $F(x_0) = y_0$):** Khi phá dấu trị tuyệt đối $|u(x)|$ trên một khoảng cho trước, xét kỹ dấu của $u(x)$ trên khoảng đó (nếu $u(x) < 0$ thì $|u(x)| = -u(x)$).
 
 *Ví dụ thực tế (Vận tốc – Quãng đường):* Quãng đường đi được từ thời điểm $t_1$ đến $t_2$ là $s = \int_{t_1}^{t_2} v(t)\,dt = F(t_2) - F(t_1)$ (chỉ tính trên khoảng thời gian xe còn chuyển động $v(t) \ge 0$).
 
 ### 2. Ba "cái bẫy" hay mất điểm
-1. **Quên chia hệ số $a$ trong $\int f(ax+b)\,dx$:** Ví dụ $\int \frac{1}{2x+3}\,dx$ lại viết thành $\ln|2x+3|$ (thiếu $\frac{1}{2}$), hoặc $\int \cos 2x\,dx$ viết thành $\sin 2x$.
-2. **Quên dấu trị tuyệt đối khi đề cho $x_0$ ở miền âm:** Cho $f(x) = \frac{1}{x}$ trên $(-\infty; 0)$ và $F(-1) = 2$, phải viết $F(x) = \ln(-x) + C$ (nhiều em quên trị tuyệt đối nên thay $x = -1$ vào $\ln x$ thấy vô nghiệm rồi bó tay!).
+1. **Quên chia hệ số $a$ trong $\int f(ax+b)\,dx$:** Ví dụ $\int \dfrac{1}{2x+3}\,dx$ lại viết thành $\ln|2x+3|$ (thiếu $\dfrac{1}{2}$), hoặc $\int \cos 2x\,dx$ viết thành $\sin 2x$.
+2. **Quên dấu trị tuyệt đối khi đề cho $x_0$ ở miền âm:** Cho $f(x) = \dfrac{1}{x}$ trên $(-\infty; 0)$ và $F(-1) = 2$, phải viết $F(x) = \ln(-x) + C$ (nhiều em quên trị tuyệt đối nên thay $x = -1$ vào $\ln x$ thấy vô nghiệm rồi bó tay!).
 3. **Bẫy "xe đã dừng hẳn trước mốc thời gian đề hỏi":** Đề hỏi quãng đường đi trong $5$ giây kể từ lúc hãm phanh, nhưng thực tế đến giây thứ $3$ vận tốc đã về $0$ $\rightarrow$ chỉ được tính tích phân từ $0$ đến $3$, **không** tính từ $0$ đến $5$!
 
 ### 3. Bài tập tự luyện (Kỹ năng 01)
-**Bài 1.1 (Bẫy hệ số $\frac{1}{a}$ & miền âm):** Cho $F(x)$ là một nguyên hàm của hàm số $f(x) = \frac{4}{2x + 3} + 3x^2$ trên khoảng $\left(-\infty; -\frac{3}{2}\right)$ thỏa mãn $F(-2) = 1$. Tính giá trị của $F(-3)$ (làm tròn kết quả đến hàng phần mười).
+**Bài 1.1 (Bẫy hệ số $\dfrac{1}{a}$ & miền âm):** Cho $F(x)$ là một nguyên hàm của hàm số $f(x) = \dfrac{4}{2x + 3} + 3x^2$ trên khoảng $\left(-\infty; -\dfrac{3}{2}\right)$ thỏa mãn $F(-2) = 1$. Tính giá trị của $F(-3)$ (làm tròn kết quả đến hàng phần mười).
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.1</summary>
 
-- $\int \left(\frac{4}{2x+3} + 3x^2\right)dx = 4 \cdot \frac{1}{2}\ln|2x+3| + x^3 + C = 2\ln|2x+3| + x^3 + C$.
-- Vì $x < -\frac{3}{2} \Rightarrow 2x + 3 < 0$, nên $F(x) = 2\ln(-2x - 3) + x^3 + C$.
+- $\int \left(\dfrac{4}{2x+3} + 3x^2\right)dx = 4 \cdot \dfrac{1}{2}\ln|2x+3| + x^3 + C = 2\ln|2x+3| + x^3 + C$.
+- Vì $x < -\dfrac{3}{2} \Rightarrow 2x + 3 < 0$, nên $F(x) = 2\ln(-2x - 3) + x^3 + C$.
 - Từ $F(-2) = 1$: $2\ln(1) + (-2)^3 + C = 1 \Leftrightarrow 0 - 8 + C = 1 \Leftrightarrow C = 9$.
 - Vậy $F(-3) = 2\ln(3) + (-3)^3 + 9 = 2\ln 3 - 18 \approx -15{,}8027...$
 - Làm tròn đến hàng phần mười: **Đáp số:** `-15,8`
@@ -52,7 +52,7 @@
 
 ### 1. Quy trình giải chuẩn 3 bước
 - **Bước 1 (Xử lý biểu thức dưới dấu tích phân):** Nếu có giá trị tuyệt đối $|g(x)|$ hoặc hàm cho bởi 2 công thức, giải $g(x) = 0$ (hoặc tìm điểm chia nhánh) nằm trong $(a; b)$ để **tách tích phân** thành tổng các đoạn con.
-- **Bước 2 (Nếu gặp dạng $\int_a^b f(mx + n)\,dx$):** Đặt $t = mx + n \Rightarrow dt = m\,dx \Rightarrow dx = \frac{dt}{m}$, đồng thời **đổi cả hai cận** $x=a \to t_1$ và $x=b \to t_2$.
+- **Bước 2 (Nếu gặp dạng $\int_a^b f(mx + n)\,dx$):** Đặt $t = mx + n \Rightarrow dt = m\,dx \Rightarrow dx = \dfrac{dt}{m}$, đồng thời **đổi cả hai cận** $x=a \to t_1$ và $x=b \to t_2$.
 - **Bước 3 (Cộng trừ tích phân):** Áp dụng $\int_a^b = \int_a^c + \int_c^b$ và $\int_a^b = -\int_b^a$.
 
 ### 2. Ba "cái bẫy" hay mất điểm
@@ -69,7 +69,7 @@
 - Trên $[-1; 1]$ có $x^2 - 1 \le 0 \Rightarrow |x^2 - 1| = 1 - x^2$.
 - Trên $[1; 2]$ có $x^2 - 1 \ge 0 \Rightarrow |x^2 - 1| = x^2 - 1$.
 - Tách tích phân:
-  $$I = \int_{-1}^1 (1 - x^2)\,dx + \int_1^2 (x^2 - 1)\,dx = \left.\left(x - \frac{x^3}{3}\right)\right|_{-1}^1 + \left.\left(\frac{x^3}{3} - x\right)\right|_1^2 = \frac{4}{3} + \frac{4}{3} = \frac{8}{3} \approx 2{,}666...$$
+  $$I = \int_{-1}^1 (1 - x^2)\,dx + \int_1^2 (x^2 - 1)\,dx = \left.\left(x - \dfrac{x^3}{3}\right)\right|_{-1}^1 + \left.\left(\dfrac{x^3}{3} - x\right)\right|_1^2 = \dfrac{4}{3} + \dfrac{4}{3} = \dfrac{8}{3} \approx 2{,}666...$$
 - Làm tròn đến hàng phần trăm: **Đáp số:** `2,67` *(Bẫy: đưa trị tuyệt đối ra ngoài sẽ ra sai thành `0`).*
 
 </details>
@@ -79,8 +79,8 @@
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.2</summary>
 
-- Đặt $t = 3x + 1 \Rightarrow dt = 3\,dx \Rightarrow dx = \frac{dt}{3}$. Đổi cận: $x = 0 \Rightarrow t = 1$; $x = 1 \Rightarrow t = 4$.
-- Suy ra $\int_0^1 f(3x+1)\,dx = \frac{1}{3}\int_1^4 f(t)\,dt = 2 \Rightarrow \int_1^4 f(x)\,dx = 6$.
+- Đặt $t = 3x + 1 \Rightarrow dt = 3\,dx \Rightarrow dx = \dfrac{dt}{3}$. Đổi cận: $x = 0 \Rightarrow t = 1$; $x = 1 \Rightarrow t = 4$.
+- Suy ra $\int_0^1 f(3x+1)\,dx = \dfrac{1}{3}\int_1^4 f(t)\,dt = 2 \Rightarrow \int_1^4 f(x)\,dx = 6$.
 - Tách cận: $\int_1^5 f(x)\,dx = \int_1^4 f(x)\,dx + \int_4^5 f(x)\,dx \Rightarrow 12 = 6 + I \Rightarrow I = 6$.
 - **Đáp số:** `6`
 
@@ -111,7 +111,7 @@
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 3.1</summary>
 
 - Giải phương trình hoành độ giao điểm: $x^2 - 2x = x \Leftrightarrow x^2 - 3x = 0 \Leftrightarrow x = 0$ hoặc $x = 3$.
-- Diện tích hình phẳng: $S = \int_0^3 |x^2 - 3x|\,dx = \int_0^3 (3x - x^2)\,dx = \left.\left(\frac{3x^2}{2} - \frac{x^3}{3}\right)\right|_0^3 = \frac{27}{2} - 9 = 4{,}5$.
+- Diện tích hình phẳng: $S = \int_0^3 |x^2 - 3x|\,dx = \int_0^3 (3x - x^2)\,dx = \left.\left(\dfrac{3x^2}{2} - \dfrac{x^3}{3}\right)\right|_0^3 = \dfrac{27}{2} - 9 = 4{,}5$.
 - **Đáp số:** `4,5`
 
 </details>
