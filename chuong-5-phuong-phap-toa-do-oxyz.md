@@ -9,16 +9,16 @@
 ### 1. Quy trình & Công thức cốt lõi
 - **Mặt phẳng $(P)$:** $Ax + By + Cz + D = 0$ có vectơ pháp tuyến (VTPT) $\vec{n} = (A; B; C)$.
   + *Mặt phẳng theo đoạn chắn* đi qua $A(a;0;0)$, $B(0;b;0)$, $C(0;0;c)$ ($a,b,c \ne 0$):
-    $$\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 1$$
+    $$\dfrac{x}{a} + \dfrac{y}{b} + \dfrac{z}{c} = 1$$
   + *Khoảng cách* từ $M(x_0; y_0; z_0)$ đến $(P)$:
-    $$d(M, (P)) = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}$$
+    $$d(M, (P)) = \dfrac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}$$
 - **Đường thẳng $\Delta$** đi qua $M_0(x_0; y_0; z_0)$ và có vectơ chỉ phương (VTCP) $\vec{u} = (a; b; c)$:
-  + *Tham số:* $\begin{cases} x = x_0 + at \\ y = y_0 + bt \\ z = z_0 + ct \end{cases}$ $\quad$ | $\quad$ *Chính tắc ($abc \ne 0$):* $\frac{x - x_0}{a} = \frac{y - y_0}{b} = \frac{z - z_0}{c}$.
+  + *Tham số:* $\begin{cases} x = x_0 + at \\ y = y_0 + bt \\ z = z_0 + ct \end{cases}$ $\quad$ | $\quad$ *Chính tắc ($abc \ne 0$):* $\dfrac{x - x_0}{a} = \dfrac{y - y_0}{b} = \dfrac{z - z_0}{c}$.
 
 ### 2. Ba "cái bẫy" hay mất điểm
-1. **Đọc nhầm VTCP khi đề viết ngược dấu `2 - y` hoặc `1 - 2x`:** Trong $\frac{x - 1}{2} = \frac{2 - y}{1} = \frac{z + 3}{3}$, phải đổi dấu $\frac{2 - y}{1} = \frac{y - 2}{-1}$ nên đi qua $(1; 2; -3)$ và VTCP $\vec{u} = (2; -1; 3)$ (**không** phải $(2; 1; 3)$!).
-2. **Nhầm phương trình đoạn chắn thiếu số `1` ở vế phải:** Nhiều em viết $\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 0$ là **SAI**.
-3. **Tính khoảng cách giữa hai mặt phẳng song song thiếu bước quy đồng hệ số:** Để dùng $\frac{|D_1 - D_2|}{\sqrt{A^2+B^2+C^2}}$, hai mặt phẳng $(P)$ và $(Q)$ bắt buộc phải có **cùng bộ $(A; B; C)$** giống hệt nhau!
+1. **Đọc nhầm VTCP khi đề viết ngược dấu `2 - y` hoặc `1 - 2x`:** Trong $\dfrac{x - 1}{2} = \dfrac{2 - y}{1} = \dfrac{z + 3}{3}$, phải đổi dấu $\dfrac{2 - y}{1} = \dfrac{y - 2}{-1}$ nên đi qua $(1; 2; -3)$ và VTCP $\vec{u} = (2; -1; 3)$ (**không** phải $(2; 1; 3)$!).
+2. **Nhầm phương trình đoạn chắn thiếu số `1` ở vế phải:** Nhiều em viết $\dfrac{x}{a} + \dfrac{y}{b} + \dfrac{z}{c} = 0$ là **SAI**.
+3. **Tính khoảng cách giữa hai mặt phẳng song song thiếu bước quy đồng hệ số:** Để dùng $\dfrac{|D_1 - D_2|}{\sqrt{A^2+B^2+C^2}}$, hai mặt phẳng $(P)$ và $(Q)$ bắt buộc phải có **cùng bộ $(A; B; C)$** giống hệt nhau!
 
 ### 3. Bài tập tự luyện (Kỹ năng 01)
 **Bài 1.1 (Mặt phẳng đoạn chắn & Khoảng cách):** Trong không gian $Oxyz$, viết phương trình mặt phẳng $(P)$ đi qua ba điểm $A(3; 0; 0)$, $B(0; -2; 0)$, $C(0; 0; 1)$. Tính khoảng cách từ điểm $M(3; -3; 2)$ đến mặt phẳng $(P)$.
@@ -26,23 +26,23 @@
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.1</summary>
 
-- Phương trình đoạn chắn của $(P)$: $\frac{x}{3} + \frac{y}{-2} + \frac{z}{1} = 1$.
+- Phương trình đoạn chắn của $(P)$: $\dfrac{x}{3} + \dfrac{y}{-2} + \dfrac{z}{1} = 1$.
 - Quy đồng khử mẫu (nhân cả hai vế với $6$): $2x - 3y + 6z = 6 \Leftrightarrow 2x - 3y + 6z - 6 = 0$.
 - Khoảng cách từ $M(3; -3; 2)$ đến $(P)$:
-  $$d(M, (P)) = \frac{|2\cdot 3 - 3\cdot (-3) + 6\cdot 2 - 6|}{\sqrt{2^2 + (-3)^2 + 6^2}} = \frac{|6 + 9 + 12 - 6|}{\sqrt{49}} = \frac{21}{7} = 3$$
+  $$d(M, (P)) = \dfrac{|2\cdot 3 - 3\cdot (-3) + 6\cdot 2 - 6|}{\sqrt{2^2 + (-3)^2 + 6^2}} = \dfrac{|6 + 9 + 12 - 6|}{\sqrt{49}} = \dfrac{21}{7} = 3$$
 - **Đáp số:** `3`
 
 </details>
 
-**Bài 1.2 (Bẫy dấu phương trình chính tắc):** Trong không gian $Oxyz$, cho đường thẳng $\Delta: \frac{x - 1}{2} = \frac{2 - y}{1} = \frac{z + 3}{3}$ cắt mặt phẳng $(Oxy)$ tại điểm $N(a; b; c)$. Tính tổng $a + b$.
+**Bài 1.2 (Bẫy dấu phương trình chính tắc):** Trong không gian $Oxyz$, cho đường thẳng $\Delta: \dfrac{x - 1}{2} = \dfrac{2 - y}{1} = \dfrac{z + 3}{3}$ cắt mặt phẳng $(Oxy)$ tại điểm $N(a; b; c)$. Tính tổng $a + b$.
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.2</summary>
 
 - Mặt phẳng $(Oxy)$ có phương trình $z = 0 \Rightarrow c = 0$.
 - Thay $z = 0$ vào phương trình của $\Delta$:
-  $$\frac{x - 1}{2} = \frac{2 - y}{1} = \frac{0 + 3}{3} = 1$$
-- Suy ra $\frac{x - 1}{2} = 1 \Leftrightarrow x = 3$, và $\frac{2 - y}{1} = 1 \Leftrightarrow y = 1$. Vậy $N(3; 1; 0)$.
+  $$\dfrac{x - 1}{2} = \dfrac{2 - y}{1} = \frac{0 + 3}{3} = 1$$
+- Suy ra $\dfrac{x - 1}{2} = 1 \Leftrightarrow x = 3$, và $\dfrac{2 - y}{1} = 1 \Leftrightarrow y = 1$. Vậy $N(3; 1; 0)$.
 - Tổng $a + b = 3 + 1 = 4$.
 - **Đáp số:** `4` *(Bẫy: nếu chuyển thành tham số bị nhầm dấu $y = 2 + t$ thay vì $y = 2 - t$ sẽ ra sai).*
 
@@ -56,26 +56,26 @@
 - **Góc giữa hai đường thẳng** $\Delta_1, \Delta_2$ (VTCP $\vec{u}_1, \vec{u}_2$):
   $$\cos(\Delta_1, \Delta_2) = \frac{|\vec{u}_1 \cdot \vec{u}_2|}{|\vec{u}_1| \cdot |\vec{u}_2|}$$
 - **Góc giữa hai mặt phẳng** $(P), (Q)$ (VTPT $\vec{n}_1, \vec{n}_2$):
-  $$\cos((P), (Q)) = \frac{|\vec{n}_1 \cdot \vec{n}_2|}{|\vec{n}_1| \cdot |\vec{n}_2|}$$
+  $$\cos((P), (Q)) = \dfrac{|\vec{n}_1 \cdot \vec{n}_2|}{|\vec{n}_1| \cdot |\vec{n}_2|}$$
 - **Góc giữa đường thẳng $\Delta$ (VTCP $\vec{u}$) và mặt phẳng $(P)$ (VTPT $\vec{n}$):** Dùng **$\sin$**!
-  $$\sin(\Delta, (P)) = \frac{|\vec{u} \cdot \vec{n}|}{|\vec{u}| \cdot |\vec{n}|}$$
+  $$\sin(\Delta, (P)) = \dfrac{|\vec{u} \cdot \vec{n}|}{|\vec{u}| \cdot |\vec{n}|}$$
 
 *Mẹo nhớ vĩnh viễn:* **"Cùng loại dùng COS (đường–đường, mặt–mặt); Khác loại dùng SIN (đường–mặt)"** — và **LUÔN CÓ TRỊ TUYỆT ĐỐI** trên tử số!
 
 ### 2. Ba "cái bẫy" hay mất điểm
-1. **Nhầm $\sin$ thành $\cos$ ở góc giữa đường thẳng và mặt phẳng:** Tính ra $\frac{1}{2}$ nhưng bấm $\arccos(\frac{1}{2}) = 60^\circ$ thay vì $\arcsin(\frac{1}{2}) = 30^\circ$!
+1. **Nhầm $\sin$ thành $\cos$ ở góc giữa đường thẳng và mặt phẳng:** Tính ra $\dfrac{1}{2}$ nhưng bấm $\arccos(\frac{1}{2}) = 60^\circ$ thay vì $\arcsin(\frac{1}{2}) = 30^\circ$!
 2. **Quên dấu giá trị tuyệt đối ở tử số:** Tích vô hướng $\vec{n}_1 \cdot \vec{n}_2$ ra số âm mà quên lấy trị tuyệt đối nên bấm máy ra góc tù ($120^\circ$, $135^\circ$) — trong khi góc giữa 2 đường/2 mặt/đường-mặt không bao giờ vượt quá $90^\circ$.
 3. **Bẫy chế độ máy tính `Radian` vs `Degree`:** Đề hỏi đơn vị *độ* nhưng máy tính đang để chữ `R` nên kết quả hiện số lẻ thập phân.
 
 ### 3. Bài tập tự luyện (Kỹ năng 02)
-**Bài 2.1 (Bẫy đường – mặt dùng $\sin$):** Trong không gian $Oxyz$, cho đường thẳng $d: \frac{x - 1}{1} = \frac{y + 2}{1} = \frac{z - 3}{2}$ và mặt phẳng $(P): 2x - y + z - 5 = 0$. Tính số đo góc giữa đường thẳng $d$ và mặt phẳng $(P)$ (đơn vị: độ).
+**Bài 2.1 (Bẫy đường – mặt dùng $\sin$):** Trong không gian $Oxyz$, cho đường thẳng $d: \dfrac{x - 1}{1} = \dfrac{y + 2}{1} = \dfrac{z - 3}{2}$ và mặt phẳng $(P): 2x - y + z - 5 = 0$. Tính số đo góc giữa đường thẳng $d$ và mặt phẳng $(P)$ (đơn vị: độ).
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.1</summary>
 
 - VTCP của $d$ là $\vec{u} = (1; 1; 2)$; VTPT của $(P)$ là $\vec{n} = (2; -1; 1)$.
 - Vì là góc giữa **đường và mặt** nên dùng **$\sin$**:
-  $$\sin(d, (P)) = \frac{|\vec{u} \cdot \vec{n}|}{|\vec{u}| \cdot |\vec{n}|} = \frac{|1\cdot 2 + 1\cdot (-1) + 2\cdot 1|}{\sqrt{1^2+1^2+2^2} \cdot \sqrt{2^2+(-1)^2+1^2}} = \frac{|3|}{\sqrt{6}\cdot\sqrt{6}} = \frac{3}{6} = \frac{1}{2}$$
+  $$\sin(d, (P)) = \dfrac{|\vec{u} \cdot \vec{n}|}{|\vec{u}| \cdot |\vec{n}|} = \dfrac{|1\cdot 2 + 1\cdot (-1) + 2\cdot 1|}{\sqrt{1^2+1^2+2^2} \cdot \sqrt{2^2+(-1)^2+1^2}} = \dfrac{|3|}{\sqrt{6}\cdot\sqrt{6}} = \frac{3}{6} = \dfrac{1}{2}$$
 - Suy ra $(d, (P)) = 30^\circ$.
 - **Đáp số:** `30` *(Bẫy: dùng nhầm $\cos$ sẽ ra sai thành `60`).*
 
@@ -88,9 +88,9 @@
 
 - VTPT lần lượt là $\vec{n}_1 = (1; 1; -2)$ và $\vec{n}_2 = (-2; 1; 1)$.
 - Vì là góc giữa **hai mặt phẳng** nên dùng **$\cos$** kèm dấu **trị tuyệt đối**:
-  $$\cos((P), (Q)) = \frac{|1\cdot(-2) + 1\cdot 1 + (-2)\cdot 1|}{\sqrt{1^2+1^2+(-2)^2} \cdot \sqrt{(-2)^2+1^2+1^2}} = \frac{|-3|}{\sqrt{6}\cdot\sqrt{6}} = \frac{3}{6} = \frac{1}{2}$$
+  $$\cos((P), (Q)) = \dfrac{|1\cdot(-2) + 1\cdot 1 + (-2)\cdot 1|}{\sqrt{1^2+1^2+(-2)^2} \cdot \sqrt{(-2)^2+1^2+1^2}} = \dfrac{|-3|}{\sqrt{6}\cdot\sqrt{6}} = \dfrac{3}{6} = \dfrac{1}{2}$$
 - Suy ra $((P), (Q)) = 60^\circ$.
-- **Đáp số:** `60` *(Bẫy: quên dấu trị tuyệt đối để $-\frac{1}{2}$ sẽ ra góc tù `120` là sai).*
+- **Đáp số:** `60` *(Bẫy: quên dấu trị tuyệt đối để $-\dfrac{1}{2}$ sẽ ra góc tù `120` là sai).*
 
 </details>
 
@@ -131,7 +131,7 @@
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 3.2</summary>
 
 - Vì mặt cầu $(S)$ tiếp xúc với $(P)$ nên bán kính bằng khoảng cách từ tâm $I$ đến $(P)$:
-  $$R = d(I, (P)) = \frac{|2\cdot 1 - 2\cdot(-2) + 3 + 3|}{\sqrt{2^2 + (-2)^2 + 1^2}} = \frac{|2 + 4 + 3 + 3|}{3} = \frac{12}{3} = 4$$
+  $$R = d(I, (P)) = \dfrac{|2\cdot 1 - 2\cdot(-2) + 3 + 3|}{\sqrt{2^2 + (-2)^2 + 1^2}} = \dfrac{|2 + 4 + 3 + 3|}{3} = \dfrac{12}{3} = 4$$
 - Mặt cầu có tâm $I(1; -2; 3)$ nên $a = 1$, $b = -2$, $c = 3$, và $R^2 = 4^2 = 16$.
 - Vậy $T = 1 + (-2) + 3 + 16 = 18$.
 - **Đáp số:** `18` *(Bẫy: quên bình phương $R$ sẽ ra sai thành `6`).*
