@@ -14,10 +14,10 @@ Cho mẫu số liệu ghép nhóm gồm các nhóm $[a_1; a_2),\; [a_2; a_3),\; 
   *(Lưu ý: Nếu đầu bảng hoặc cuối bảng có nhóm tần số bằng $0$ thì phải bỏ nhóm đó đi trước khi lấy đầu mút).*
 
 - **Khoảng tứ phân vị ($\Delta_Q = Q_3 - Q_1$):**
-  1. **Tìm $Q_1$:** Tính $\frac{n}{4}$. Nhóm đầu tiên $[a_p; a_{p+1})$ có tần số tích lũy $\ge \frac{n}{4}$ là nhóm chứa $Q_1$:
-     $$Q_1 = a_p + \frac{\frac{n}{4} - (m_1 + \dots + m_{p-1})}{m_p} \cdot (a_{p+1} - a_p)$$
-  2. **Tìm $Q_3$:** Tính $\frac{3n}{4}$. Nhóm đầu tiên $[a_q; a_{q+1})$ có tần số tích lũy $\ge \frac{3n}{4}$ là nhóm chứa $Q_3$:
-     $$Q_3 = a_q + \frac{\frac{3n}{4} - (m_1 + \dots + m_{q-1})}{m_q} \cdot (a_{q+1} - a_q)$$
+  1. **Tìm $Q_1$:** Tính $\frac{n}{4}$. Nhóm đầu tiên $[a_p; a_{p+1})$ có tần số tích lũy $\ge \dfrac{n}{4}$ là nhóm chứa $Q_1$:
+     $$Q_1 = a_p + \dfrac{\frac{n}{4} - (m_1 + \dots + m_{p-1})}{m_p} \cdot (a_{p+1} - a_p)$$
+  2. **Tìm $Q_3$:** Tính $\dfrac{3n}{4}$. Nhóm đầu tiên $[a_q; a_{q+1})$ có tần số tích lũy $\ge \dfrac{3n}{4}$ là nhóm chứa $Q_3$:
+     $$Q_3 = a_q + \dfrac{\frac{3n}{4} - (m_1 + \dots + m_{q-1})}{m_q} \cdot (a_{q+1} - a_q)$$
   3. **Kết luận:** $\Delta_Q = Q_3 - Q_1$.
 
 *Ý nghĩa cần nhớ:* Khoảng biến thiên $R$ và Khoảng tứ phân vị $\Delta_Q$ càng lớn thì mẫu số liệu càng phân tán; riêng **$\Delta_Q$ không bị ảnh hưởng bởi các giá trị bất thường** (ngoại lệ), còn $R$ thì có.
@@ -58,8 +58,8 @@ Tính khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm tr
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.2</summary>
 
 - Cỡ mẫu $n = 6 + 10 + 12 + 8 + 4 = 40$. Lập dãy tần số tích lũy: $6 \rightarrow 16 \rightarrow 28 \rightarrow 36 \rightarrow 40$.
-- $\frac{n}{4} = 10 \Rightarrow$ Nhóm chứa $Q_1$ là $[40; 60)$:
-  $$Q_1 = 40 + \frac{10 - 6}{10} \cdot (60 - 40) = 40 + 8 = 48$$
+- $\dfrac{n}{4} = 10 \Rightarrow$ Nhóm chứa $Q_1$ là $[40; 60)$:
+  $$Q_1 = 40 + \dfrac{10 - 6}{10} \cdot (60 - 40) = 40 + 8 = 48$$
 - $\frac{3n}{4} = 30 \Rightarrow$ Nhóm chứa $Q_3$ là $[80; 100)$:
   $$Q_3 = 80 + \frac{30 - 28}{8} \cdot (100 - 80) = 80 + 5 = 85$$
 - Khoảng tứ phân vị: $\Delta_Q = Q_3 - Q_1 = 85 - 48 = 37$.
@@ -72,11 +72,11 @@ Tính khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm tr
 ## 🔹 Kỹ năng 02: Phương sai, Độ lệch chuẩn & So sánh độ ổn định (Bài 10)
 
 ### 1. Quy trình giải chuẩn 3 bước
-- **Bước 1 (Tính giá trị đại diện từng nhóm):** Với nhóm $[a_i; a_{i+1})$ thì giá trị đại diện là $x_i = \frac{a_i + a_{i+1}}{2}$.
+- **Bước 1 (Tính giá trị đại diện từng nhóm):** Với nhóm $[a_i; a_{i+1})$ thì giá trị đại diện là $x_i = \dfrac{a_i + a_{i+1}}{2}$.
 - **Bước 2 (Tính số trung bình $\bar{x}$):**
-  $$\bar{x} = \frac{m_1x_1 + m_2x_2 + \dots + m_kx_k}{n}$$
+  $$\bar{x} = \dfrac{m_1x_1 + m_2x_2 + \dots + m_kx_k}{n}$$
 - **Bước 3 (Tính Phương sai $s^2$ và Độ lệch chuẩn $s$):**
-  $$s^2 = \frac{1}{n}\left[m_1(x_1 - \bar{x})^2 + \dots + m_k(x_k - \bar{x})^2\right] = \frac{m_1x_1^2 + \dots + m_kx_k^2}{n} - \bar{x}^2$$
+  $$s^2 = \dfrac{1}{n}\left[m_1(x_1 - \bar{x})^2 + \dots + m_k(x_k - \bar{x})^2\right] = \dfrac{m_1x_1^2 + \dots + m_kx_k^2}{n} - \bar{x}^2$$
   $$s = \sqrt{s^2}$$
 
 *Ý nghĩa cần nhớ:* Để so sánh hai mẫu số liệu có số trung bình xấp xỉ nhau, mẫu nào có **phương sai $s^2$ (hoặc độ lệch chuẩn $s$) nhỏ hơn** thì mức độ phân tán nhỏ hơn $\Rightarrow$ **ổn định / đồng đều hơn**.
@@ -99,9 +99,9 @@ Tính độ lệch chuẩn $s$ của mẫu số liệu ghép nhóm trên (làm t
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.1</summary>
 
 - Giá trị đại diện các nhóm lần lượt là: $12;\; 16;\; 20;\; 24$. Cỡ mẫu $n = 20$.
-- Số trung bình: $\bar{x} = \frac{3\cdot 12 + 7\cdot 16 + 6\cdot 20 + 4\cdot 24}{20} = \frac{364}{20} = 18{,}2$.
+- Số trung bình: $\bar{x} = \dfrac{3\cdot 12 + 7\cdot 16 + 6\cdot 20 + 4\cdot 24}{20} = \dfrac{364}{20} = 18{,}2$.
 - Phương sai (chia cho $n = 20$):
-  $$s^2 = \frac{3(12 - 18{,}2)^2 + 7(16 - 18{,}2)^2 + 6(20 - 18{,}2)^2 + 4(24 - 18{,}2)^2}{20} = \frac{303{,}2}{20} = 15{,}16$$
+  $$s^2 = \dfrac{3(12 - 18{,}2)^2 + 7(16 - 18{,}2)^2 + 6(20 - 18{,}2)^2 + 4(24 - 18{,}2)^2}{20} = \dfrac{303{,}2}{20} = 15{,}16$$
 - Độ lệch chuẩn: $s = \sqrt{15{,}16} \approx 3{,}8935...$
 - Làm tròn đến hàng phần trăm: **Đáp số:** `3,89` *(Cảnh báo: nếu bấm máy tính đọc nhầm sang $s_x$ chia cho $n-1=19$ sẽ ra sai thành `3,99`).*
 
@@ -119,8 +119,8 @@ Tính độ lệch chuẩn $s_B$ của mẫu số liệu Máy B (làm tròn kế
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.2</summary>
 
 - Giá trị đại diện của Máy B là: $18{,}5;\; 19{,}5;\; 20{,}5;\; 21{,}5$ với $n = 25$.
-- $\bar{x}_B = \frac{3\cdot 18{,}5 + 9\cdot 19{,}5 + 10\cdot 20{,}5 + 3\cdot 21{,}5}{25} = \frac{500{,}5}{25} = 20{,}02$.
-- Phương sai: $s_B^2 = \frac{3\cdot 18{,}5^2 + 9\cdot 19{,}5^2 + 10\cdot 20{,}5^2 + 3\cdot 21{,}5^2}{25} - 20{,}02^2 = 401{,}53 - 400{,}8004 = 0{,}7296$.
+- $\bar{x}_B = \dfrac{3\cdot 18{,}5 + 9\cdot 19{,}5 + 10\cdot 20{,}5 + 3\cdot 21{,}5}{25} = \dfrac{500{,}5}{25} = 20{,}02$.
+- Phương sai: $s_B^2 = \dfrac{3\cdot 18{,}5^2 + 9\cdot 19{,}5^2 + 10\cdot 20{,}5^2 + 3\cdot 21{,}5^2}{25} - 20{,}02^2 = 401{,}53 - 400{,}8004 = 0{,}7296$.
 - Độ lệch chuẩn: $s_B = \sqrt{0{,}7296} \approx 0{,}854... \approx 0{,}85$.
 - So sánh: Vì $s_A = \sqrt{0{,}64} = 0{,}80 < s_B \approx 0{,}85$ nên **Máy A sản xuất đồng đều hơn**.
 - **Đáp số ($s_B$):** `0,85`
