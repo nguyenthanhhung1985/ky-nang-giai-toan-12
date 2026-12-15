@@ -1,6 +1,6 @@
-# 📘 Chương VI: Xác suất có điều kiện (Toán 12)
+# 📘 Chương VI: Xác suất có điều kiện
 
-> **Cách tự ôn:** Phân biệt thật kỹ **biến cố đã xảy ra** (đứng sau dấu gạch đứng `$|$`) với **biến cố cần tính xác suất** (đứng trước dấu gạch đứng), vẽ nhanh sơ đồ hình cây cho các bài toán nhiều giai đoạn, và luôn kiểm tra tổng xác suất của các nhánh xuất phát từ cùng một nút phải bằng **$1$**. Tự nháp trước khi bấm mở **Gợi ý & Đáp số**.
+**Cách tự ôn:** Phân biệt thật kỹ **biến cố đã xảy ra** (đứng sau dấu gạch đứng `$|$`) với **biến cố cần tính xác suất** (đứng trước dấu gạch đứng), vẽ nhanh sơ đồ hình cây cho các bài toán nhiều giai đoạn, và luôn kiểm tra tổng xác suất của các nhánh xuất phát từ cùng một nút phải bằng **$1$**. Tự nháp trước khi bấm mở **Gợi ý & Đáp số**.
 
 ---
 
@@ -8,8 +8,8 @@
 
 ### 1. Quy trình & Công thức cốt lõi
 - **Định nghĩa xác suất có điều kiện:** Cho hai biến cố $A$ và $B$ bất kì với $P(B) > 0$. Xác suất của biến cố $A$ với điều kiện biến cố $B$ đã xảy ra được kí hiệu là $P(A|B)$ và tính bởi:
-  $$P(A|B) = \frac{P(AB)}{P(B)}$$
-  *(Trong không gian mẫu hữu hạn các kết quả đồng khả năng: $P(A|B) = \frac{n(AB)}{n(B)}$).*
+  $$P(A|B) = \dfrac{P(AB)}{P(B)}$$
+  *(Trong không gian mẫu hữu hạn các kết quả đồng khả năng: $P(A|B) = \dfrac{n(AB)}{n(B)}$).*
 - **Công thức nhân xác suất:** Với hai biến cố $A, B$ bất kì:
   $$P(AB) = P(B) \cdot P(A|B) = P(A) \cdot P(B|A)$$
 - **Trường hợp hai biến cố độc lập:** Nếu $A$ và $B$ độc lập thì việc biến cố này xảy ra không ảnh hưởng đến biến cố kia:
@@ -33,8 +33,8 @@
 - Số viên bi mang số chẵn là: $n(B) = 4 + 2 = 6$.
 - Số viên bi vừa màu đỏ vừa mang số chẵn là: $n(AB) = 4$.
 - Áp dụng công thức xác suất có điều kiện:
-  $$P(A|B) = \frac{n(AB)}{n(B)} = \frac{4}{6} = \frac{2}{3} \approx 0,67$$
-- **Đáp số:** `0,67` *(Bẫy: nếu tính nhầm $P(B|A)$ sẽ lấy $\frac{4}{7} \approx 0,57$ là sai).*
+  $$P(A|B) = \dfrac{n(AB)}{n(B)} = \dfrac{4}{6} = \dfrac{2}{3} \approx 0,67$$
+- **Đáp số:** `0,67` *(Bẫy: nếu tính nhầm $P(B|A)$ sẽ lấy $\dfrac{4}{7} \approx 0,57$ là sai).*
 
 </details>
 
@@ -45,11 +45,11 @@
 
 - Lô hàng có $10 - 3 = 7$ chính phẩm và $3$ phế phẩm.
 - Gọi $A_1$ là biến cố *"Lần 1 lấy được chính phẩm"*, $A_2$ là biến cố *"Lần 2 lấy được chính phẩm"*.
-- Ở lần 1: $P(A_1) = \frac{7}{10}$.
-- Khi $A_1$ đã xảy ra, trong lô còn $9$ sản phẩm với $6$ chính phẩm nên $P(A_2|A_1) = \frac{6}{9} = \frac{2}{3}$.
+- Ở lần 1: $P(A_1) = \dfrac{7}{10}$.
+- Khi $A_1$ đã xảy ra, trong lô còn $9$ sản phẩm với $6$ chính phẩm nên $P(A_2|A_1) = \dfrac{6}{9} = \dfrac{2}{3}$.
 - Áp dụng công thức nhân xác suất:
-  $$P(A_1A_2) = P(A_1) \cdot P(A_2|A_1) = \frac{7}{10} \cdot \frac{6}{9} = \frac{7}{15}$$
-- **Đáp số:** `7/15` *(hoặc làm tròn `0,47`)* *(Bẫy: nếu nhầm là có hoàn lại và tính $\frac{7}{10} \cdot \frac{7}{10} = \frac{49}{100}$ sẽ ra sai).*
+  $$P(A_1A_2) = P(A_1) \cdot P(A_2|A_1) = \dfrac{7}{10} \cdot \dfrac{6}{9} = \frac{7}{15}$$
+- **Đáp số:** `7/15` *(hoặc làm tròn `0,47`)* *(Bẫy: nếu nhầm là có hoàn lại và tính $\dfrac{7}{10} \cdot \dfrac{7}{10} = \dfrac{49}{100}$ sẽ ra sai).*
 
 </details>
 
@@ -98,9 +98,9 @@
 - Suy ra $\overline{A}$ là biến cố *"Viên bi chuyển sang là bi đen"* $\Rightarrow P(\overline{A}) = \frac{6}{10} = 0,6$.
 - Gọi $B$ là biến cố *"Viên bi lấy ra từ hộp 2 là bi trắng"*. Sau khi nhận thêm $1$ bi, hộp 2 có tổng cộng $9$ viên bi:
   + Nếu $A$ xảy ra: hộp 2 có $6$ trắng, $3$ đen $\Rightarrow P(B|A) = \frac{6}{9} = \frac{2}{3}$.
-  + Nếu $\overline{A}$ xảy ra: hộp 2 có $5$ trắng, $4$ đen $\Rightarrow P(B|\overline{A}) = \frac{5}{9}$.
+  + Nếu $\overline{A}$ xảy ra: hộp 2 có $5$ trắng, $4$ đen $\Rightarrow P(B|\overline{A}) = \dfrac{5}{9}$.
 - Áp dụng công thức xác suất toàn phần:
-  $$P(B) = 0,4 \cdot \frac{6}{9} + 0,6 \cdot \frac{5}{9} = \frac{2,4 + 3}{9} = \frac{5,4}{9} = 0,6$$
+  $$P(B) = 0,4 \cdot \dfrac{6}{9} + 0,6 \cdot \dfrac{5}{9} = \dfrac{2,4 + 3}{9} = \dfrac{5,4}{9} = 0,6$$
 - **Đáp số:** `0,6` *(hoặc `0,60`)*
 
 </details>
@@ -112,9 +112,9 @@
 ### 1. Quy trình & Công thức cốt lõi
 - **Ý nghĩa thực tế:** Nếu công thức xác suất toàn phần đi từ **Nguyên nhân $\rightarrow$ Kết quả** $P(B)$, thì công thức Bayes đi ngược từ **Kết quả đã biết $\rightarrow$ Nguyên nhân** $P(A|B)$.
 - **Công thức Bayes:** Cho hai biến cố $A$ và $B$ với $P(A) > 0$, $P(B) > 0$:
-  $$P(A|B) = \frac{P(A) \cdot P(B|A)}{P(B)} = \frac{P(A) \cdot P(B|A)}{P(A) \cdot P(B|A) + P(\overline{A}) \cdot P(B|\overline{A})}$$
+  $$P(A|B) = \dfrac{P(A) \cdot P(B|A)}{P(B)} = \dfrac{P(A) \cdot P(B|A)}{P(A) \cdot P(B|A) + P(\overline{A}) \cdot P(B|\overline{A})}$$
 - **Mẹo tính nhanh theo Sơ đồ hình cây:**
-  $$P(\text{Nhánh } A \mid \text{Kết quả } B) = \frac{\text{Tích xác suất của nhánh dẫn tới } A \text{ và } B}{\text{Tổng xác suất của tất cả các nhánh dẫn tới } B}$$
+  $$P(\text{Nhánh } A \mid \text{Kết quả } B) = \dfrac{\text{Tích xác suất của nhánh dẫn tới } A \text{ và } B}{\text{Tổng xác suất của tất cả các nhánh dẫn tới } B}$$
 
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Nhầm lẫn "độ nhạy" và "dương tính giả" trong bài toán xét nghiệm y khoa:**
