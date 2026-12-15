@@ -15,29 +15,29 @@
 *Ví dụ nhanh:* Hình lập phương $ABCD.A'B'C'D'$ cạnh $a$ có $\vec{AB} + \vec{AD} + \vec{AA'} = \vec{AC'}$, nên $|\vec{AB} + \vec{AD} + \vec{AA'}| = AC' = a\sqrt{3}$.
 
 ### 2. Ba "cái bẫy" hay mất điểm
-1. **Nhầm góc giữa hai vectơ chưa chung gốc:** Trong tam giác đều $ABC$ có $\widehat{ABC} = 60^\circ$, nhưng góc $(\vec{AB}, \vec{BC}) = 180^\circ - 60^\circ = 120^\circ$ (vì điểm $B$ là ngọn của $\vec{AB}$ và là gốc của $\vec{BC}$).
+1. **Nhầm góc giữa hai vectơ chưa chung gốc:** Trong tam giác đều $ABC$ có $\widehat{ABC} = 60^\circ$, nhưng góc $\overrightarrow{AB}, \overrightarrow{BC}) = 180^\circ - 60^\circ = 120^\circ$ (vì điểm $B$ là ngọn của $\overrightarrow{AB}$ và là gốc của $\overrightarrow{BC}$).
 2. **Quên dấu âm của tích vô hướng:** Khi góc giữa hai vectơ là góc tù ($90^\circ < \alpha \le 180^\circ$) thì $\cos\alpha < 0 \Rightarrow \vec{u} \cdot \vec{v} < 0$.
-3. **Dùng sai quy tắc hình hộp:** Chỉ cộng 3 cạnh chung 1 đỉnh $A$ ($\vec{AB} + \vec{AD} + \vec{AA'}$); nếu đề đổi chiều một vectơ thành $\vec{DA}$ hoặc $\vec{A'A}$ thì phải đổi dấu trước khi cộng.
+3. **Dùng sai quy tắc hình hộp:** Chỉ cộng 3 cạnh chung 1 đỉnh $A$ ($\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'}$); nếu đề đổi chiều một vectơ thành $\overrightarrow{DA}$ hoặc $\overrightarrow{A'A}$ thì phải đổi dấu trước khi cộng.
 
 ### 3. Bài tập tự luyện (Kỹ năng 01)
-**Bài 1.1:** Cho tứ diện đều $ABCD$ có cạnh bằng $4$. Tính giá trị của tích vô hướng $\vec{AB} \cdot \vec{BC}$.
+**Bài 1.1:** Cho tứ diện đều $ABCD$ có cạnh bằng $4$. Tính giá trị của tích vô hướng $\overrightarrow{AB} \cdot \overrightarrow{BC}$.
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.1</summary>
 
-- Hai vectơ $\vec{AB}$ và $\vec{BC}$ chưa chung gốc. Dựng vectơ đối hoặc đưa về chung gốc $B$: $(\vec{AB}, \vec{BC}) = 180^\circ - \widehat{ABC} = 180^\circ - 60^\circ = 120^\circ$.
-- $\vec{AB} \cdot \vec{BC} = 4 \cdot 4 \cdot \cos 120^\circ = 16 \cdot \left(-\frac{1}{2}\right) = -8$.
+- Hai vectơ $\overrightarrow{AB}$ và $ \overrightarrow{BC}$ chưa chung gốc. Dựng vectơ đối hoặc đưa về chung gốc $B$: $\overrightarrow{AB},\overrightarrow{BC}) = 180^\circ - \widehat{ABC} = 180^\circ - 60^\circ = 120^\circ$.
+- $\overrightarrow{AB} \cdot \overrightarrow{BC} = 4 \cdot 4 \cdot \cos 120^\circ = 16 \cdot \left(-\dfrac{1}{2}\right) = -8$.
 - **Đáp số:** `-8` *(Bẫy: lấy $\cos 60^\circ$ sẽ ra nhầm `8`).*
 
 </details>
 
-**Bài 1.2:** Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 2$, $AD = 3$, $AA' = 6$. Tính độ dài của vectơ $\vec{u} = \vec{AB} + \vec{AD} + \vec{AA'}$.
+**Bài 1.2:** Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 2$, $AD = 3$, $AA' = 6$. Tính độ dài của vectơ $\vec{u} = \overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'}$.
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.2</summary>
 
-- Theo quy tắc hình hộp: $\vec{u} = \vec{AB} + \vec{AD} + \vec{AA'} = \vec{AC'}$.
-- Vì $ABCD.A'B'C'D'$ là hình hộp chữ nhật nên $|\vec{AC'}| = \sqrt{AB^2 + AD^2 + AA'^2} = \sqrt{2^2 + 3^2 + 6^2} = \sqrt{49} = 7$.
+- Theo quy tắc hình hộp: $\vec{u} = \overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'} = \overrightarrow{AC'}$.
+- Vì $ABCD.A'B'C'D'$ là hình hộp chữ nhật nên $|\overrightarrow{AC'}| = \sqrt{AB^2 + AD^2 + AA'^2} = \sqrt{2^2 + 3^2 + 6^2} = \sqrt{49} = 7$.
 - **Đáp số:** `7`
 
 </details>
@@ -47,7 +47,7 @@
 ## 🔹 Kỹ năng 02: Hệ trục tọa độ $Oxyz$ & Biểu thức tọa độ
 
 ### 1. Quy trình nhớ nhanh công thức
-- **Tọa độ vectơ & Độ dài:** Với $A(x_A; y_A; z_A)$ và $B(x_B; y_B; z_B)$ thì $\vec{AB} = (x_B - x_A;\; y_B - y_A;\; z_B - z_A)$ (**sau trừ trước**).
+- **Tọa độ vectơ & Độ dài:** Với $A(x_A; y_A; z_A)$ và $B(x_B; y_B; z_B)$ thì $\overrightarrow{AB} = (x_B - x_A;\; y_B - y_A;\; z_B - z_A)$ (**sau trừ trước**).
 - **Hình chiếu vuông góc của $M(a; b; c)$:** **"Chiếu lên cái nào, giữ nguyên cái đó, phần thiếu cho bằng $0$"**.
   + Lên trục $Ox$: $(a; 0; 0)$.
   + Lên mặt phẳng $(Oxz)$: $(a; 0; c)$.
@@ -56,9 +56,9 @@
   $$\cos(\vec{u}, \vec{v}) = \frac{x_1x_2 + y_1y_2 + z_1z_2}{\sqrt{x_1^2+y_1^2+z_1^2} \cdot \sqrt{x_2^2+y_2^2+z_2^2}}$$
 
 ### 2. Ba "cái bẫy" hay mất điểm
-1. **Nhầm thứ tự đỉnh hình bình hành $ABCD$:** Hình bình hành $ABCD$ ứng với $\vec{AB} = \vec{DC} \Leftrightarrow D = A + C - B$ (nhiều em nhớ nhầm thành $A + B - C$ là sai thứ tự đỉnh thành $ABDC$).
+1. **Nhầm thứ tự đỉnh hình bình hành $ABCD$:** Hình bình hành $ABCD$ ứng với $\overrightarrow{AB} = \overrightarrow{DC} \Leftrightarrow D = A + C - B$ (nhiều em nhớ nhầm thành $A + B - C$ là sai thứ tự đỉnh thành $ABDC$).
 2. **Đảo ngược quy tắc hình chiếu:** Chiếu lên mặt phẳng $(Oxy)$ lại giữ $z$ cho $x=y=0$ là **SAI** $\rightarrow$ trên $(Oxy)$ chỉ có $x, y$ nên phải cho $z = 0$.
-3. **Tính ngược vectơ:** Khi đề hỏi $\cos(\vec{BA}, \vec{AC})$ lại đi tính $\vec{AB}$ và $\vec{AC}$ làm dấu của $\cos$ bị ngược ($60^\circ$ thành $120^\circ$ hoặc ngược lại).
+3. **Tính ngược vectơ:** Khi đề hỏi $\cos(\overrightarrow{BA}, \overrightarrow{AC})$ lại đi tính $\overrightarrow{AB}$ và $\overrightarrow{AC}$ làm dấu của $\cos$ bị ngược ($60^\circ$ thành $120^\circ$ hoặc ngược lại).
 
 ### 3. Bài tập tự luyện (Kỹ năng 02)
 **Bài 2.1:** Trong không gian $Oxyz$, cho ba điểm $A(1; -2; 3)$, $B(4; 0; -1)$, $C(2; 5; 2)$. Gọi $D$ là đỉnh thứ tư của hình bình hành $ABCD$, và $M(x_M; y_M; z_M)$ là hình chiếu vuông góc của điểm $D$ lên mặt phẳng $(Oxz)$. Tính $x_M + y_M + z_M$.
@@ -66,7 +66,7 @@
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.1</summary>
 
-- Vì $ABCD$ là hình bình hành nên $\vec{AB} = \vec{DC} \Rightarrow D = A + C - B = (1+2-4;\; -2+5-0;\; 3+2-(-1)) = (-1;\; 3;\; 6)$.
+- Vì $ABCD$ là hình bình hành nên $ \overrightarrow{AB} = \overrightarrow{DC} \Rightarrow D = A + C - B = (1+2-4;\; -2+5-0;\; 3+2-(-1)) = (-1;\; 3;\; 6)$.
 - Chiếu $D(-1; 3; 6)$ lên mặt phẳng $(Oxz)$ (cho $y = 0$): $M(-1; 0; 6)$.
 - Tổng $x_M + y_M + z_M = -1 + 0 + 6 = 5$.
 - **Đáp số:** `5`
